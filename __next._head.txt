@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[67147,["/propozice-cat-gato-next/_next/static/chunks/16~fzm.m4mi9f.js","/propozice-cat-gato-next/_next/static/chunks/16~uovpatx3cu.js"],"ViewportBoundary"]
+3:I[67147,["/propozice-cat-gato-next/_next/static/chunks/16~fzm.m4mi9f.js","/propozice-cat-gato-next/_next/static/chunks/16~uovpatx3cu.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CAT-GATO — Český výrobce potřeb pro mazlíčky | Lutín, od 1999"}],["$","meta","1",{"name":"description","content":"Výroba kočičích škrabadel, psích pelechů, klecí pro hlodavce, ptačích doplňků, akvárií Pacific a skleněných terárií. Vlastní výroba v Lutíně, dodávky po celé Evropě. CAT-GATO s.r.o. od roku 1999."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"OzVC6XGvOXwVK12A2XltQ"}

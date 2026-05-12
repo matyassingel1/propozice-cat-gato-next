@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Home - CAT-GATO</title>
+
+
+<!--[if gt IE 7]>
+<link href="http://cat-gato.com/cal-templates/catgato/css/bootstrap.min.css" rel="stylesheet" />
+<link href="http://cat-gato.com/cal-templates/catgato/css/style.css" rel="stylesheet" />
+<![endif]-->
+<!--[if !IE]><!-->
+<link href="http://cat-gato.com/cal-templates/catgato/css/bootstrap.min.css" rel="stylesheet" />
+<link href="http://cat-gato.com/cal-templates/catgato/css/style.css" rel="stylesheet" />
+<![endif]-->
+<!--[if lte IE 7]>
+<link href="http://cat-gato.com/cal-templates/catgato/css/bootstrap.min.css" rel="stylesheet" />
+<link href="http://cat-gato.com/cal-templates/catgato/css/style.ie6.css" rel="stylesheet" />
+<![endif]-->
+  <script src="http://cat-gato.com/cal-bin/external-scripts/jquery.js" type="text/javascript"></script>
+  <script src="http://cat-gato.com/cal-bin/external-scripts/supersleight.js" type="text/javascript"></script>
+  <script src="http://cat-gato.com/cal-bin/external-scripts/catgato.js" type="text/javascript"></script>
+
+</head>
+<body class="topLinkHome">
+<div class="container topCont"><div class="row-fluid">
+    <div class="span5"><br />
+        <a href="http://cat-gato.com?lang=en"><img src="http://cat-gato.com/cal-templates/catgato/images/logo.png" alt="logo" /></a>
+    </div>
+    <div class="span7">
+        
+<table style="margin: 2px 0 0 auto;">
+    <tr>
+        <td class="langBox hvren" style="background-color: #b4b4b4;">
+<a href="http://cat-gato.com?lang=en">EN</a>
+        </td>
+        <td style="width: 1px;"></td>
+        <td class="langBox hvrde" style=""><a href="http://cat-gato.com?lang=de">DE</a></td>
+        <td style="width: 1px;"></td>
+        <td class="langBox hvrfr" style=""><a href="http://cat-gato.com?lang=fr">FR</a></td>
+        <td style="width: 1px;"></td>
+        <td class="langBox hvrnl" style=""><a href="http://cat-gato.com?lang=nl">NL</a></td>
+        <td style="width: 1px;"></td>
+        <td class="langBox hvrcz" style=""><a href="http://cat-gato.com?lang=cz">CZ</a></td>
+    </tr>
+</table>
+
+
+        <ul class="btn-group pull-right" style="display: inline !important;">
+            <li class="btn"><a href="http://cat-gato.com?lang=en">Home</a></li>
+            <li class="btn"><a href="http://cat-gato.com/about-us?lang=en">About</a></li>
+            <li class="btn"><a href="http://cat-gato.com/contact?lang=en">Contact</a></li>
+            <li class="btn"><a href="http://cat-gato.com/list?lang=en&amp;type=new">New Products</a></li>
+        </ul>
+    </div>
+</div></div>
+<div class="container">
+
+<div class="row-fluid animalBox">
+    <div class="span2 animal animalCats" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/cats_hover_aktiv.png)">
+        <div class="heading arrowActive">
+        <a href="http://cat-gato.com?lang=en&amp;id=48">Cats</a>
+        </div>
+    </div>
+    <div class="span2 animal animalDogs" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/dogs.png);">
+        <div class="heading"><a href="http://cat-gato.com?lang=en&amp;id=51">Dogs</a></div>
+    </div>
+    <div class="span2 animal animalRodents" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/rodents.png);">
+        <div class="heading"><a href="http://cat-gato.com?lang=en&amp;id=52">Rodents</a></div>
+    </div>
+    <div class="span2 animal animalHens" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/hens.png);">
+        <div class="heading">
+            <a href="http://cat-gato.com?lang=en&amp;id=95">Hens</a>
+        </div>
+    </div> 
+    <div class="span2 animal animalBirds" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/birds.png);">
+        <div class="heading">
+            <a href="http://cat-gato.com?lang=en&amp;id=53">Birds</a>
+        </div>
+    </div>
+    <div class="span2 animal animalAq" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/aq.png);">
+        <div class="heading"><a href="http://cat-gato.com?lang=en&amp;id=36">Aquariums</a></div>
+    </div>
+    <div class="span2 animal animalTerrariums" style="background-image: url(http://cat-gato.com/cal-templates/catgato/images/terrariums.png);">
+        <div class="heading"><a href="http://cat-gato.com?lang=en&amp;id=54">Terrariums</a></div>
+    </div>
+</div>
+<div class="bannerHome">
+<div class="subcats subcatsFirst">
+                        <a href="http://cat-gato.com/list?id=75&amp;lang=en">Scratching posts</a>
+                            </div> <div class="subcats subcatsMiddle">
+                        <a href="http://cat-gato.com/list?id=76&amp;lang=en">Textile	
+</a>
+                            </div> <div class="subcats subcatsMiddle">
+                        <a href="http://cat-gato.com/list?id=77&amp;lang=en">Plastic</a>
+                            </div> <div class="subcats subcatsLast">
+                        <a href="http://cat-gato.com/list?id=90&amp;lang=en">Transport & hygiene
+</a>
+                            </div> <div style="clear: left;"></div>
+<a href="http://cat-gato.com/list?id=75&amp;lang=en"><img src="http://cat-gato.com/cal-templates/catgato/images/banner_cats.jpg" alt="category image" /></a>
+</div>
+<div class="arrowL"><div><a href="http://cat-gato.com?lang=en&amp;id=54"></a></div></div>
+<div class="arrowR"><div><a href="http://cat-gato.com?lang=en&amp;id=51"></a></div></div>        
+
+
+<div class="row-fluid" style="position: static;">
+    <div class="span9" style="border-right: 1px solid #C6C6C6;">
+        <h2 style="margin-top: 0;">About</h2>
+
+        <p>Company CAT-GATO s.r.o. was found in 1999 and is specialized in the production 
+            of pet products to improve the life and comfort of small animals. At the very beginning, 
+            the company was specialized in production of cat scratching posts. 
+            Subsequently, the production was extended to various range of products as aquariums, 
+            textile products, plastic items, wood and leather goods.</p>
+        
+        <div class="moreInfo"><a href="http://cat-gato.com/about-us?lang=en">More</a></div>
+    </div>
+    
+    <div class="span3">
+        <h2 style="margin-top: 0;">Contact</h2>
+        <p>Jana Sigmunda 301</p>
+        <p>783 49 Lutín</p>
+        <p>Czech Republic</p>
+
+        <abbr title="Phone">Tel.</abbr>: +420 585 652 754<br />
+        <abbr title="Fax">Fax</abbr>: +420 585 652 751
+    </div>
+</div>
+</div>
+<footer>
+        <div class="container footers"><div class="row-fluid">
+    <div class="span12" style="text-align: right; padding-top: 45px;">
+        © 2026 CAT-GATO, s.r.o., all rights reserved<br />
+        <a href="http://cat-gato.com/legal?lang=en">Legal notice</a>
+    </div>
+</div></div>
+</footer>
+</body>
+</html> 
+    
